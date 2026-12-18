@@ -1,0 +1,164 @@
+/* 1. Universal box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margins */
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+/* 4. Responsive images and media */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Form elements inherit typography */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 6. Buttons */
+button {
+  cursor: pointer;
+}
+
+/* 7. Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+}
+
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  color: #f9faf8;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f2937;
+  padding: 1rem 5%;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #f9faf8;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  list-style: none;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f9faf8;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  background-color: #1f2937;
+  gap: 2rem;
+}
+
+.hero-text {
+  width: 470px;
+  margin: 4rem 0;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-image {
+  width: 470px;
+  height: auto;
+  margin: 4rem 0;
+}
+
+.hero-signup {
+  font-size: 2rem;
+  color: #f9faf8;
+  background-color: #3882f6;
+  border-radius: 10px;
+  padding: 0 1rem;
+}
+
+.hero-image{
+    width: 470px;
+    height: 248.89px;
+    background-color: #9e9d9b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 180px;
+    height: 250px;
+}
+
+.information{
+    display: flex;
+    flex-direction: column;
+}
+
+.information h2{
+    text-align: center;
+}
+
+.img-holder{
+    border: 2px solid #3882f6;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.card-container{
+    display: flex;
+    justify-content: space-evenly;
+}
